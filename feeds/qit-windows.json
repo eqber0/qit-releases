@@ -1,15 +1,20 @@
 {
-  "version": "0.7.30",
-  "date": "2026-11-22",
-  "notes": "qriD (Windows): iki tuşlu kısayollar; A+D ya da Ctrl+A+D gibi iki normal tuşla kısayol atanabilir (kaydederken ilk tuşu basılı tutup ikinciye basın; kullanırken ikisine birlikte basın). macOS'ta iki tuşlu kısayol henüz yok, sonraki sürümde.",
-  "url": "https://github.com/eqber0/qit-releases/releases/tag/qit-v0.7.30",
+  "version": "0.7.31",
+  "date": "2026-12-07",
+  "notes": "qeeK (Windows): yeni görsel türleri önizlenir: TGA, DDS, JPEG XR (jxr, wdp), QOI, PPM/PGM/PBM, Radiance HDR ve OpenEXR. Yalnız Windows; macOS'ta değişiklik yok.",
+  "url": "https://github.com/eqber0/qit-releases/releases/tag/qit-v0.7.31",
   "windows": {
-    "url": "https://github.com/eqber0/qit-releases/releases/download/qit-v0.7.30/qiT-Setup-x64.exe",
-    "sha256": "b0bbb0787c64ffa07a57c3f7a41043cfe43922c6a151a71fa8d335da024e6603",
-    "size": 6146893,
-    "signature": "44e44a0ade0b4a6e53023cc746ad2600a9b766d4ce5c4d1daae10293289e2d759c3c48eb782a6609fbe6ac85fddfd138f2f0fdce1788620944a610ee12fe3e07"
+    "url": "https://github.com/eqber0/qit-releases/releases/download/qit-v0.7.31/qiT-Setup-x64.exe",
+    "sha256": "5739e2ff519e79294a406946c089e00a1efabac2c407f4a5e5569c093abb1279",
+    "size": 6281298,
+    "signature": "c7d6cc5293b2ccada6df4a85a24bbf7412a6a8fc5abe7aea3a5f0dd360ff533dda101d3b4f5a88ab759ec588da43d0116b2ae6b0ccb7cf1973a1335374aae709"
   },
   "history": [
+    {
+      "version": "0.7.31",
+      "date": "2026-12-07",
+      "notes": "qeeK (Windows): yeni görsel türleri önizlenir: TGA, DDS, JPEG XR (jxr, wdp), QOI, PPM/PGM/PBM, Radiance HDR ve OpenEXR. Yalnız Windows; macOS'ta değişiklik yok."
+    },
     {
       "version": "0.7.30",
       "date": "2026-11-22",

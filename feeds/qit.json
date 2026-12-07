@@ -1,15 +1,20 @@
 {
-  "version": "0.7.30",
-  "date": "2026-11-22",
-  "notes": "qriD (Windows): iki tuşlu kısayollar; A+D ya da Ctrl+A+D gibi iki normal tuşla kısayol atanabilir (kaydederken ilk tuşu basılı tutup ikinciye basın; kullanırken ikisine birlikte basın). macOS'ta iki tuşlu kısayol henüz yok, sonraki sürümde.",
+  "version": "0.7.31",
+  "date": "2026-12-07",
+  "notes": "qeeK (Windows): yeni görsel türleri önizlenir: TGA, DDS, JPEG XR (jxr, wdp), QOI, PPM/PGM/PBM, Radiance HDR ve OpenEXR. Yalnız Windows; macOS'ta değişiklik yok.",
   "macos": {
-    "url": "https://github.com/eqber0/qit-releases/releases/download/qit-v0.7.30/qiT-macOS-0.7.30.zip",
-    "sha256": "d5989dc3d0b930990d29cdd43d96ad508aace75581fc7e534657691cebfbcbbb",
-    "size": 17103297,
+    "url": "https://github.com/eqber0/qit-releases/releases/download/qit-v0.7.31/qiT-macOS-0.7.31.zip",
+    "sha256": "7309f621754068cce99c3b3e45d30c2e5b727ee97d9d6c742a06bab45716a32e",
+    "size": 17103523,
     "minimumSystemVersion": "15.2",
-    "signature": "8b63c5e3e117983545cda98c09ad555e6a9cdc16c4d6f103bd3a071ab02442ba45eba9579bd37f38da4864dce47233dcffbafab77b230d4e3bd441e727d2a10e"
+    "signature": "b4e9fda8cdfc91259af433dee9392c9dc5fe6de285e25ad919f575afc55da646de22c629e65574f02972ef3d2593bbb600835af0eb719e0e0697c511b6030805"
   },
   "history": [
+    {
+      "version": "0.7.31",
+      "date": "2026-12-07",
+      "notes": "qeeK (Windows): yeni görsel türleri önizlenir: TGA, DDS, JPEG XR (jxr, wdp), QOI, PPM/PGM/PBM, Radiance HDR ve OpenEXR. Yalnız Windows; macOS'ta değişiklik yok."
+    },
     {
       "version": "0.7.30",
       "date": "2026-11-22",
