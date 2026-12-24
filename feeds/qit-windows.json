@@ -1,15 +1,20 @@
 {
-  "version": "0.7.32",
+  "version": "0.7.33",
   "date": "2026-12-24",
-  "notes": "qriD: Özel düzenin varsa qiT panelinde sol/sağ düğmelerinin yerinde düzenlerinin küçük haritaları çıkar. Bir bölgeye tıkla, son kullandığın pencere oraya yerleşsin. Özel düzen yoksa düğmeler eskisi gibi kalır; öteki yerleşimler Tüm yerleşimler menüsünde.",
-  "url": "https://github.com/eqber0/qit-releases/releases/tag/qit-v0.7.32",
+  "notes": "qriD: qiT panelindeki özel düzen haritaları artık düzen seçer. Birine tıkla, o düzen seçili olsun; Shift basılıyken pencere sürüklediğinde onun bölgeleri çıkar. Panel açık kalır, seçili düzen işaretlidir. Panelden bölgeye tıklayıp pencere yerleştirme kalktı. Yatay ve dikey ekranların seçimi ayrıdır.",
+  "url": "https://github.com/eqber0/qit-releases/releases/tag/qit-v0.7.33",
   "windows": {
-    "url": "https://github.com/eqber0/qit-releases/releases/download/qit-v0.7.32/qiT-Setup-x64.exe",
-    "sha256": "faf82f6790725e59e4133505b808c70c5821aa3492a35c329f7bc8ef31a89ee4",
-    "size": 6294797,
-    "signature": "1a67cecd8c3e7245259504d27d9405b5c4d85d720b422a5123b720af491eb17a9029075b4162c3fd3abb2035669eadb9a2728c1e9c4d4ef1182840d24e923e09"
+    "url": "https://github.com/eqber0/qit-releases/releases/download/qit-v0.7.33/qiT-Setup-x64.exe",
+    "sha256": "a166b87069425e772d199d4f0adcb06781b94ff105b94630a87b44f20e3a86dc",
+    "size": 6294393,
+    "signature": "20558dcba7c243d03241e0450b332082964d90d75dec8a7d0d27f2d2bc120de8f10baf9a824c5f93efa33bdf55e519578fb620e21120c06f3b4146c3626f9207"
   },
   "history": [
+    {
+      "version": "0.7.33",
+      "date": "2026-12-24",
+      "notes": "qriD: qiT panelindeki özel düzen haritaları artık düzen seçer. Birine tıkla, o düzen seçili olsun; Shift basılıyken pencere sürüklediğinde onun bölgeleri çıkar. Panel açık kalır, seçili düzen işaretlidir. Panelden bölgeye tıklayıp pencere yerleştirme kalktı. Yatay ve dikey ekranların seçimi ayrıdır."
+    },
     {
       "version": "0.7.32",
       "date": "2026-12-24",

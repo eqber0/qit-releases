@@ -1,15 +1,20 @@
 {
-  "version": "0.7.32",
+  "version": "0.7.33",
   "date": "2026-12-24",
-  "notes": "qriD: Özel düzenin varsa qiT panelinde sol/sağ düğmelerinin yerinde düzenlerinin küçük haritaları çıkar. Bir bölgeye tıkla, son kullandığın pencere oraya yerleşsin. Özel düzen yoksa düğmeler eskisi gibi kalır; öteki yerleşimler Tüm yerleşimler menüsünde.",
+  "notes": "qriD: qiT panelindeki özel düzen haritaları artık düzen seçer. Birine tıkla, o düzen seçili olsun; Shift basılıyken pencere sürüklediğinde onun bölgeleri çıkar. Panel açık kalır, seçili düzen işaretlidir. Panelden bölgeye tıklayıp pencere yerleştirme kalktı. Yatay ve dikey ekranların seçimi ayrıdır.",
   "macos": {
-    "url": "https://github.com/eqber0/qit-releases/releases/download/qit-v0.7.32/qiT-macOS-0.7.32.zip",
-    "sha256": "dcc124f4fa7a80145b5d47be5af54c3511271b9c32223c10bdd54cac24023930",
-    "size": 17146719,
+    "url": "https://github.com/eqber0/qit-releases/releases/download/qit-v0.7.33/qiT-macOS-0.7.33.zip",
+    "sha256": "63c0aa27609ed80c7b5e156ae1d21f5d25382f543a4314746fe81e877b18379e",
+    "size": 17130144,
     "minimumSystemVersion": "15.2",
-    "signature": "4b273b6fa7a65e68d5d3bebb92c9af6722bb3bfd913d31c87ddeaac16e6b3501be783e9610cdb5e32ac03a99ebb95c04eb317c17c1a0fc7cd8add8ce6583970c"
+    "signature": "6899fcf06cb9777b5eb59ca06ea2441e39edb632cb808b3f120d02982a22627b792033261b4c69a3ec32c200699dbb8aa83f41846d2810a25e83a2c7c208f10e"
   },
   "history": [
+    {
+      "version": "0.7.33",
+      "date": "2026-12-24",
+      "notes": "qriD: qiT panelindeki özel düzen haritaları artık düzen seçer. Birine tıkla, o düzen seçili olsun; Shift basılıyken pencere sürüklediğinde onun bölgeleri çıkar. Panel açık kalır, seçili düzen işaretlidir. Panelden bölgeye tıklayıp pencere yerleştirme kalktı. Yatay ve dikey ekranların seçimi ayrıdır."
+    },
     {
       "version": "0.7.32",
       "date": "2026-12-24",
