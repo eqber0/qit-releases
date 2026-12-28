@@ -1,15 +1,20 @@
 {
-  "version": "0.7.33",
-  "date": "2026-12-24",
-  "notes": "qriD: qiT panelindeki özel düzen haritaları artık düzen seçer. Birine tıkla, o düzen seçili olsun; Shift basılıyken pencere sürüklediğinde onun bölgeleri çıkar. Panel açık kalır, seçili düzen işaretlidir. Panelden bölgeye tıklayıp pencere yerleştirme kalktı. Yatay ve dikey ekranların seçimi ayrıdır.",
+  "version": "0.7.34",
+  "date": "2026-12-28",
+  "notes": "qroL (macOS): yeni \"Trackpad imleci\" ayarı. Dahili ve harici trackpad'de imleç, sistemin izin verdiği en yüksek hızın üstüne çıkabilir (1–5×). Fare ve kaydırma hızı değişmez. Varsayılan 1×; qiT Ayarlar › qroL'dan ayarlanır. Windows'ta bu ayar yok.\n\nqatE (macOS ve Windows): artık yalnız Discord'u etkiler, sistem geneline proxy değişkeni yazmaz. qiT kapanınca Claude, git ve curl gibi uygulamaların bağlantısı kopmaz. Güncelledikten sonra açık terminalleri ve Discord'u bir kez kapatıp aç.",
   "macos": {
-    "url": "https://github.com/eqber0/qit-releases/releases/download/qit-v0.7.33/qiT-macOS-0.7.33.zip",
-    "sha256": "63c0aa27609ed80c7b5e156ae1d21f5d25382f543a4314746fe81e877b18379e",
-    "size": 17130144,
+    "url": "https://github.com/eqber0/qit-releases/releases/download/qit-v0.7.34/qiT-macOS-0.7.34.zip",
+    "sha256": "f146d05a4079334286b55a76710a532f5adb4c3cba6fa8fd5f66070d875e171c",
+    "size": 17189240,
     "minimumSystemVersion": "15.2",
-    "signature": "6899fcf06cb9777b5eb59ca06ea2441e39edb632cb808b3f120d02982a22627b792033261b4c69a3ec32c200699dbb8aa83f41846d2810a25e83a2c7c208f10e"
+    "signature": "d7ee8e668ac338aa767d657d3ea40b592e3fdc5f281cac6501cf61a3856c66e094e056d2bced343ed69e45d48319a5679adbde6c6ba12c152ba8cf7fd2369808"
   },
   "history": [
+    {
+      "version": "0.7.34",
+      "date": "2026-12-28",
+      "notes": "qroL (macOS): yeni \"Trackpad imleci\" ayarı. Dahili ve harici trackpad'de imleç, sistemin izin verdiği en yüksek hızın üstüne çıkabilir (1–5×). Fare ve kaydırma hızı değişmez. Varsayılan 1×; qiT Ayarlar › qroL'dan ayarlanır. Windows'ta bu ayar yok.\n\nqatE (macOS ve Windows): artık yalnız Discord'u etkiler, sistem geneline proxy değişkeni yazmaz. qiT kapanınca Claude, git ve curl gibi uygulamaların bağlantısı kopmaz. Güncelledikten sonra açık terminalleri ve Discord'u bir kez kapatıp aç."
+    },
     {
       "version": "0.7.33",
       "date": "2026-12-24",

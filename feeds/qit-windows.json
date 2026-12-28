@@ -1,15 +1,20 @@
 {
-  "version": "0.7.33",
-  "date": "2026-12-24",
-  "notes": "qriD: qiT panelindeki özel düzen haritaları artık düzen seçer. Birine tıkla, o düzen seçili olsun; Shift basılıyken pencere sürüklediğinde onun bölgeleri çıkar. Panel açık kalır, seçili düzen işaretlidir. Panelden bölgeye tıklayıp pencere yerleştirme kalktı. Yatay ve dikey ekranların seçimi ayrıdır.",
-  "url": "https://github.com/eqber0/qit-releases/releases/tag/qit-v0.7.33",
+  "version": "0.7.34",
+  "date": "2026-12-28",
+  "notes": "qroL (macOS): yeni \"Trackpad imleci\" ayarı. Dahili ve harici trackpad'de imleç, sistemin izin verdiği en yüksek hızın üstüne çıkabilir (1–5×). Fare ve kaydırma hızı değişmez. Varsayılan 1×; qiT Ayarlar › qroL'dan ayarlanır. Windows'ta bu ayar yok.\n\nqatE (macOS ve Windows): artık yalnız Discord'u etkiler, sistem geneline proxy değişkeni yazmaz. qiT kapanınca Claude, git ve curl gibi uygulamaların bağlantısı kopmaz. Güncelledikten sonra açık terminalleri ve Discord'u bir kez kapatıp aç.",
+  "url": "https://github.com/eqber0/qit-releases/releases/tag/qit-v0.7.34",
   "windows": {
-    "url": "https://github.com/eqber0/qit-releases/releases/download/qit-v0.7.33/qiT-Setup-x64.exe",
-    "sha256": "a166b87069425e772d199d4f0adcb06781b94ff105b94630a87b44f20e3a86dc",
-    "size": 6294393,
-    "signature": "20558dcba7c243d03241e0450b332082964d90d75dec8a7d0d27f2d2bc120de8f10baf9a824c5f93efa33bdf55e519578fb620e21120c06f3b4146c3626f9207"
+    "url": "https://github.com/eqber0/qit-releases/releases/download/qit-v0.7.34/qiT-Setup-x64.exe",
+    "sha256": "ccaae855eba5424ff74829e9cdd680b5eb1f41c638a988b3588ba02c74ea02ed",
+    "size": 6291483,
+    "signature": "9baaa5e39bf37c24b5de8bcdc6ade3bb7b0b1760044ff4e90d8609f68da2e03961b9b0fd361a2b1bb978c187b40cfb7a62c2b8c3c33f3667969cc18ce9caf30d"
   },
   "history": [
+    {
+      "version": "0.7.34",
+      "date": "2026-12-28",
+      "notes": "qroL (macOS): yeni \"Trackpad imleci\" ayarı. Dahili ve harici trackpad'de imleç, sistemin izin verdiği en yüksek hızın üstüne çıkabilir (1–5×). Fare ve kaydırma hızı değişmez. Varsayılan 1×; qiT Ayarlar › qroL'dan ayarlanır. Windows'ta bu ayar yok.\n\nqatE (macOS ve Windows): artık yalnız Discord'u etkiler, sistem geneline proxy değişkeni yazmaz. qiT kapanınca Claude, git ve curl gibi uygulamaların bağlantısı kopmaz. Güncelledikten sonra açık terminalleri ve Discord'u bir kez kapatıp aç."
+    },
     {
       "version": "0.7.33",
       "date": "2026-12-24",
