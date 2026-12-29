@@ -1,15 +1,20 @@
 {
-  "version": "0.7.34",
-  "date": "2026-12-28",
-  "notes": "qroL (macOS): yeni \"Trackpad imleci\" ayarı. Dahili ve harici trackpad'de imleç, sistemin izin verdiği en yüksek hızın üstüne çıkabilir (1–5×). Fare ve kaydırma hızı değişmez. Varsayılan 1×; qiT Ayarlar › qroL'dan ayarlanır. Windows'ta bu ayar yok.\n\nqatE (macOS ve Windows): artık yalnız Discord'u etkiler, sistem geneline proxy değişkeni yazmaz. qiT kapanınca Claude, git ve curl gibi uygulamaların bağlantısı kopmaz. Güncelledikten sonra açık terminalleri ve Discord'u bir kez kapatıp aç.",
+  "version": "0.7.35",
+  "date": "2026-12-29",
+  "notes": "qocK (macOS): Alt Tab ve Dock önizlemesinde görünen hayalet pencereler (ör. tarayıcının boş \"This Window\" kartları) artık listelenmez. Başka Space'teki, küçültülmüş ve gizli pencereler görünmeye devam eder.",
   "macos": {
-    "url": "https://github.com/eqber0/qit-releases/releases/download/qit-v0.7.34/qiT-macOS-0.7.34.zip",
-    "sha256": "f146d05a4079334286b55a76710a532f5adb4c3cba6fa8fd5f66070d875e171c",
-    "size": 17189240,
+    "url": "https://github.com/eqber0/qit-releases/releases/download/qit-v0.7.35/qiT-macOS-0.7.35.zip",
+    "sha256": "5ca6b89753655006a6e2c74c18a10b72e88d9751097fa01155aa8d031e62984c",
+    "size": 17189934,
     "minimumSystemVersion": "15.2",
-    "signature": "d7ee8e668ac338aa767d657d3ea40b592e3fdc5f281cac6501cf61a3856c66e094e056d2bced343ed69e45d48319a5679adbde6c6ba12c152ba8cf7fd2369808"
+    "signature": "602ab17b24b01b8eebbbbcff3d4cae5e055473210687aa36ba2e6b3f268dc0b6ed84eb5400f9619411d9d72d056e59e8516f3be5e0d34e70c453470082f97d07"
   },
   "history": [
+    {
+      "version": "0.7.35",
+      "date": "2026-12-29",
+      "notes": "qocK (macOS): Alt Tab ve Dock önizlemesinde görünen hayalet pencereler (ör. tarayıcının boş \"This Window\" kartları) artık listelenmez. Başka Space'teki, küçültülmüş ve gizli pencereler görünmeye devam eder."
+    },
     {
       "version": "0.7.34",
       "date": "2026-12-28",
